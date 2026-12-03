@@ -1,0 +1,245 @@
+/* ---------- Common styles ---------- */
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.page-header,
+.page-footer {
+  background-color: #1a3c6e;
+  color: #fff;
+  padding: 15px 20px;
+}
+
+.page-header h1 { margin: 0; }
+.page-footer { text-align: center; }
+.page-footer p { margin: 0; }
+
+.page-nav {
+  background-color: #2f5fa8;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.page-nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 18px;
+}
+
+.page-nav a:hover { text-decoration: underline; }
+
+section {
+  padding: 30px 20px;
+  border-bottom: 1px solid #ddd;
+  scroll-margin-top: 50px;
+}
+
+/* ---------- TASK 1: Shadow effects ---------- */
+.shadow-row {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.shadow-box {
+  width: 300px;
+  padding: 10px;
+  background-color: #fff;
+  box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.35);   /* x, y, blur, colour */
+  transition: box-shadow 0.3s;
+}
+
+.shadow-box img {
+  width: 100%;
+  display: block;
+}
+
+.shadow-box:hover {
+  box-shadow: 10px 10px 25px rgba(26, 60, 110, 0.6);
+}
+
+.shadow-hover:hover {
+  box-shadow: 0 0 25px 6px #2f5fa8;
+}
+
+.text-shadow {
+  font-size: 32px;
+  text-shadow: 3px 3px 5px #999;
+}
+
+/* ---------- TASK 2: Animations ---------- */
+.anim-box {
+  width: 260px;
+  padding: 15px;
+  background-color: #ffd966;
+  position: relative;
+
+  animation-name: slide;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+  animation-delay: 1s;
+}
+
+@keyframes slide {
+  0%   { left: 0;     background-color: #ffd966; }
+  50%  { left: 300px; background-color: #9ec5ff; }
+  100% { left: 0;     background-color: #ffd966; }
+}
+
+.anim-pulse {
+  margin-top: 20px;
+  width: 260px;
+  padding: 15px;
+  background-color: #b6e3b6;
+
+  animation: pulse 1.5s 0s 3;    /* name duration delay iteration-count */
+}
+
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* ---------- TASK 2: Pagination ---------- */
+.pagination {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 25px;
+  display: flex;
+}
+
+.pagination a {
+  display: block;
+  padding: 8px 14px;
+  text-decoration: none;
+  color: #1a3c6e;
+  border: 1px solid #b8c4d6;
+  background-color: #fff;
+  transition: background-color 0.3s;
+}
+
+.pagination a:hover:not(.active) {
+  background-color: #dbe7fa;           /* hover effect */
+}
+
+.pagination a.active {
+  background-color: #1a3c6e;
+  color: #fff;
+  border-color: #1a3c6e;
+}
+
+.with-space li { margin-right: 8px; }
+.with-space a { border-radius: 4px; }
+
+.no-space li { margin-right: 0; }
+.no-space li + li a { border-left: none; }    /* avoids double borders */
+
+/* ---------- TASK 3: Positions ---------- */
+.pos-area {
+  border: 2px dashed #888;
+  padding: 15px;
+  background-color: #f7f9fc;
+}
+
+.pos-box {
+  padding: 10px;
+  margin-bottom: 15px;
+  background-color: #9ec5ff;
+  border: 2px solid #1a3c6e;
+}
+
+.pos-static { position: static; }
+
+.pos-relative {
+  position: relative;
+  top: 30px;
+  left: 40px;
+}
+
+.pos-parent {
+  position: relative;               /* the absolute child is placed inside this box */
+  height: 150px;
+  margin-bottom: 15px;
+  padding: 10px;
+  background-color: #eee;
+  border: 2px solid #333;
+}
+
+.pos-absolute {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 220px;
+  margin: 0;
+}
+
+.sticky-scroll {
+  height: 160px;
+  overflow-y: scroll;
+  border: 2px solid #333;
+  background-color: #fff;
+}
+
+.pos-sticky {
+  position: sticky;
+  top: 0;
+  margin: 0 0 10px;
+  background-color: #ffd966;
+}
+
+.fixed-badge {
+  position: fixed;                   /* stays at the same spot on screen */
+  bottom: 15px;
+  right: 15px;
+  padding: 10px 14px;
+  background-color: crimson;
+  color: #fff;
+  border-radius: 4px;
+  z-index: 20;
+}
+
+/* ---------- TASK 4: Overflow ---------- */
+.overflow-row {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.overflow-box {
+  width: 220px;
+  height: 130px;
+  padding: 10px;
+  border: 2px solid #1a3c6e;
+  background-color: #fff;
+}
+
+.overflow-box h4 { margin: 0 0 6px; }
+
+.of-scroll { overflow: scroll; }
+.of-auto   { overflow: auto; }
+.of-hidden { overflow: hidden; }
+
+/* ---------- TASK 5: Opacity ---------- */
+.opacity-row {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.opacity-row img {
+  display: block;
+  transition: opacity 0.3s;
+}
+
+.op-100 { opacity: 1; }
+.op-60  { opacity: 0.6; }
+.op-30  { opacity: 0.3; }
+
+.opacity-row img:hover { opacity: 1; }

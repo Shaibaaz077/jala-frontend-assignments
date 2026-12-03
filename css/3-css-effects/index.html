@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Effects</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>CSS Effects</h1>
+    </header>
+
+    <nav class="page-nav">
+      <a href="#task1">1. Shadows</a>
+      <a href="#task2">2. Animations and pagination</a>
+      <a href="#task3">3. Positions</a>
+      <a href="#task4">4. Overflow</a>
+      <a href="#task5">5. Opacity</a>
+    </nav>
+
+    <!-- ============ TASK 1: Shadow effects ============ -->
+    <section id="task1">
+      <h2>Task 1: Shadow effects</h2>
+      <p>Hover over the boxes to see the shadow change.</p>
+
+      <div class="shadow-row">
+        <div class="shadow-box">
+          <img
+            src="https://picsum.photos/id/1015/300/180"
+            alt="Sample landscape"
+          />
+          <p>box-shadow on an image box</p>
+        </div>
+
+        <div class="shadow-box shadow-hover">
+          <img src="https://picsum.photos/id/1025/300/180" alt="Sample dog" />
+          <p>Bigger shadow on hover</p>
+        </div>
+      </div>
+
+      <h3 class="text-shadow">This heading has a text-shadow</h3>
+    </section>
+
+    <!-- ============ TASK 2: Animations and pagination ============ -->
+    <section id="task2">
+      <h2>Task 2: Animations</h2>
+
+      <div class="anim-box">
+        name: slide | duration: 3s | iteration-count: infinite | delay: 1s
+      </div>
+
+      <div class="anim-pulse">
+        name: pulse | duration: 1.5s | iteration-count: 3 | delay: 0s
+      </div>
+
+      <h2>Pagination</h2>
+
+      <h3>Hoverable, with spaces between items</h3>
+      <ul class="pagination with-space">
+        <li><a href="#task2">&laquo;</a></li>
+        <li><a href="#task2" class="active">1</a></li>
+        <li><a href="#task2">2</a></li>
+        <li><a href="#task2">3</a></li>
+        <li><a href="#task2">4</a></li>
+        <li><a href="#task2">&raquo;</a></li>
+      </ul>
+
+      <h3>Hoverable, without spaces between items</h3>
+      <ul class="pagination no-space">
+        <li><a href="#task2">&laquo;</a></li>
+        <li><a href="#task2" class="active">1</a></li>
+        <li><a href="#task2">2</a></li>
+        <li><a href="#task2">3</a></li>
+        <li><a href="#task2">4</a></li>
+        <li><a href="#task2">&raquo;</a></li>
+      </ul>
+    </section>
+
+    <!-- ============ TASK 3: Positions ============ -->
+    <section id="task3">
+      <h2>Task 3: Positions</h2>
+
+      <div class="pos-area">
+        <div class="pos-box pos-static">position: static (default)</div>
+        <div class="pos-box pos-relative">
+          position: relative (moved 30px down and 40px right from its normal
+          place)
+        </div>
+
+        <div class="pos-parent">
+          <div class="pos-box pos-absolute">
+            position: absolute (top 10px, right 10px of the parent)
+          </div>
+          <p>This is the parent box (position: relative).</p>
+        </div>
+
+        <div class="sticky-scroll">
+          <div class="pos-box pos-sticky">
+            position: sticky (sticks to the top while you scroll inside this
+            box)
+          </div>
+          <p>Scroll inside this box.</p>
+          <p>The sticky heading stays at the top.</p>
+          <p>Keep scrolling.</p>
+          <p>More content.</p>
+          <p>More content.</p>
+          <p>More content.</p>
+          <p>More content.</p>
+          <p>End of box.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TASK 4: Overflow ============ -->
+    <section id="task4">
+      <h2>Task 4: Overflow</h2>
+
+      <div class="overflow-row">
+        <div class="overflow-box of-scroll">
+          <h4>overflow: scroll</h4>
+          <p>
+            This box has fixed height and width. The content is longer than the
+            box, so scrollbars always appear and you can scroll to see the rest
+            of the text. Keep reading until the end of this paragraph to see how
+            the scrolling behaves inside the box.
+          </p>
+        </div>
+
+        <div class="overflow-box of-auto">
+          <h4>overflow: auto</h4>
+          <p>
+            Scrollbars appear only when the content is too big for the box. This
+            text is long enough to need one. Keep reading until the end of this
+            paragraph to see how the scrolling behaves inside the box.
+          </p>
+        </div>
+
+        <div class="overflow-box of-hidden">
+          <h4>overflow: hidden</h4>
+          <p>
+            Extra content is clipped and cannot be scrolled to. This text is
+            long enough to be cut off. Keep reading until the end of this
+            paragraph to see how the scrolling behaves inside the box.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TASK 5: Opacity ============ -->
+    <section id="task5">
+      <h2>Task 5: Opacity on an image</h2>
+      <p>Hover over an image to make it fully visible.</p>
+
+      <div class="opacity-row">
+        <div>
+          <img
+            class="op-100"
+            src="https://picsum.photos/id/1011/250/160"
+            alt="Opacity 1"
+          />
+          <p>opacity: 1</p>
+        </div>
+        <div>
+          <img
+            class="op-60"
+            src="https://picsum.photos/id/1011/250/160"
+            alt="Opacity 0.6"
+          />
+          <p>opacity: 0.6</p>
+        </div>
+        <div>
+          <img
+            class="op-30"
+            src="https://picsum.photos/id/1011/250/160"
+            alt="Opacity 0.3"
+          />
+          <p>opacity: 0.3</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- position: fixed demo: stays in the same place on screen while scrolling -->
+    <div class="fixed-badge">position: fixed</div>
+
+    <footer class="page-footer">
+      <p>CSS Effects Assignment</p>
+    </footer>
+  </body>
+</html>

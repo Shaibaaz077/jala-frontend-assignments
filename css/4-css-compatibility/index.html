@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Task 5: viewport meta tag, makes the page responsive on mobile -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Compatibility</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>CSS Compatibility</h1>
+    </header>
+
+    <nav class="page-nav">
+      <a href="#task1">1. Table layout</a>
+      <a href="#task2">2. List styles</a>
+      <a href="#task3">3. Grids</a>
+      <a href="#task4">4. Hero image</a>
+      <a href="#task5">5. Viewport and media queries</a>
+    </nav>
+
+    <!-- ============ TASK 4: Hero image (placed at the top of the page) ============ -->
+    <div class="hero" id="task4">
+      <div class="hero-text">
+        <h2>Task 4: Hero Image</h2>
+        <p>A large image with text on top of it</p>
+        <a href="#task5" class="hero-btn">Go to Task 5</a>
+      </div>
+    </div>
+
+    <!-- ============ TASK 1: Table layout ============ -->
+    <section id="task1">
+      <h2>Task 1: Table layout</h2>
+
+      <h3>table-layout: fixed</h3>
+      <p>
+        Column widths come from the first row and the table width. Long text is
+        cut or wrapped inside the cell.
+      </p>
+      <table class="tbl tbl-fixed">
+        <tr>
+          <th>Name</th>
+          <th>Course</th>
+          <th>Remarks</th>
+        </tr>
+        <tr>
+          <td>Aman</td>
+          <td>HTML</td>
+          <td>Averyveryverylongwordthatdoesnotfitinsidethecellwidth</td>
+        </tr>
+        <tr>
+          <td>Sara</td>
+          <td>CSS</td>
+          <td>Good</td>
+        </tr>
+      </table>
+
+      <h3>table-layout: auto (default)</h3>
+      <p>
+        Column widths adjust to the content, so the long word makes its column
+        wider.
+      </p>
+      <table class="tbl tbl-auto">
+        <tr>
+          <th>Name</th>
+          <th>Course</th>
+          <th>Remarks</th>
+        </tr>
+        <tr>
+          <td>Aman</td>
+          <td>HTML</td>
+          <td>Averyveryverylongwordthatdoesnotfitinsidethecellwidth</td>
+        </tr>
+        <tr>
+          <td>Sara</td>
+          <td>CSS</td>
+          <td>Good</td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- ============ TASK 2: List style type ============ -->
+    <section id="task2">
+      <h2>Task 2: list-style-type</h2>
+
+      <div class="list-row">
+        <ul class="ls-disc">
+          <li>disc</li>
+          <li>Second</li>
+          <li>Third</li>
+        </ul>
+        <ul class="ls-circle">
+          <li>circle</li>
+          <li>Second</li>
+          <li>Third</li>
+        </ul>
+        <ul class="ls-square">
+          <li>square</li>
+          <li>Second</li>
+          <li>Third</li>
+        </ul>
+        <ul class="ls-none">
+          <li>none</li>
+          <li>Second</li>
+          <li>Third</li>
+        </ul>
+        <ol class="ls-decimal">
+          <li>decimal</li>
+          <li>Second</li>
+          <li>Third</li>
+        </ol>
+        <ol class="ls-roman">
+          <li>upper-roman</li>
+          <li>Second</li>
+          <li>Third</li>
+        </ol>
+        <ol class="ls-alpha">
+          <li>lower-alpha</li>
+          <li>Second</li>
+          <li>Third</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ TASK 3: Grids of different types ============ -->
+    <section id="task3">
+      <h2>Task 3: Grids</h2>
+
+      <h3>1. Equal columns (repeat and fr)</h3>
+      <div class="grid grid-equal">
+        <div>1</div>
+        <div>2</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+        <div>6</div>
+      </div>
+
+      <h3>2. Fixed and flexible columns (200px 1fr 2fr)</h3>
+      <div class="grid grid-mixed">
+        <div>200px</div>
+        <div>1fr</div>
+        <div>2fr</div>
+        <div>200px</div>
+        <div>1fr</div>
+        <div>2fr</div>
+      </div>
+
+      <h3>3. Responsive grid (auto-fit and minmax)</h3>
+      <div class="grid grid-auto">
+        <div>A</div>
+        <div>B</div>
+        <div>C</div>
+        <div>D</div>
+        <div>E</div>
+        <div>F</div>
+      </div>
+
+      <h3>4. Spanning cells (grid-column and grid-row)</h3>
+      <div class="grid grid-span">
+        <div class="span-wide">Spans 2 columns</div>
+        <div class="span-tall">Spans 2 rows</div>
+        <div>3</div>
+        <div>4</div>
+        <div>5</div>
+      </div>
+
+      <h3>5. Page layout (grid-template-areas)</h3>
+      <div class="grid-areas">
+        <div class="a-header">Header</div>
+        <div class="a-sidebar">Sidebar</div>
+        <div class="a-main">Main content</div>
+        <div class="a-footer">Footer</div>
+      </div>
+    </section>
+
+    <!-- ============ TASK 5: Viewport, grid, media queries, image, video ============ -->
+    <section id="task5">
+      <h2>Task 5: Viewport, grid, media queries, image and video</h2>
+      <p>
+        Resize the browser window. The grid goes from 3 columns to 2, then 1.
+        The background colour also changes.
+      </p>
+
+      <div class="responsive-grid">
+        <div class="card">
+          <img
+            src="https://picsum.photos/id/1015/400/250"
+            alt="Responsive image 1"
+          />
+          <p>Responsive image 1</p>
+        </div>
+        <div class="card">
+          <img
+            src="https://picsum.photos/id/1025/400/250"
+            alt="Responsive image 2"
+          />
+          <p>Responsive image 2</p>
+        </div>
+        <div class="card">
+          <img
+            src="https://picsum.photos/id/1011/400/250"
+            alt="Responsive image 3"
+          />
+          <p>Responsive image 3</p>
+        </div>
+      </div>
+
+      <h3>Responsive video</h3>
+      <div class="video-wrap">
+        <video controls>
+          <source
+            src="https://www.w3schools.com/html/mov_bbb.mp4"
+            type="video/mp4"
+          />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p>CSS Compatibility Assignment</p>
+    </footer>
+  </body>
+</html>

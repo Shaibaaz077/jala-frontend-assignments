@@ -1,0 +1,141 @@
+/* ===== TASK 1: CSS COMMENTS =====
+   This is a multi-line CSS comment.
+   Comments are ignored by the browser. */
+
+/* This is a single-line comment */
+
+/* ---------- Common styles ---------- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6; /* comment at the end of a line */
+}
+
+.page-header,
+.page-footer {
+  background-color: #1a3c6e;
+  color: #fff;
+  padding: 15px 20px;
+}
+
+.page-header h1 { margin: 0; }
+
+.page-footer { text-align: center; }
+.page-footer p { margin: 0; }
+
+.page-nav {
+  background-color: #2f5fa8;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.page-nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 18px;
+}
+
+.page-nav a:hover { text-decoration: underline; }
+
+section { padding: 30px 20px; }
+
+/* ---------- TASK 2: Background colour and image ---------- */
+.bg-section {
+  background-color: #cfe8ff;                          /* colour (shows if image fails) */
+  background-image: url("https://picsum.photos/1200/800");
+  background-attachment: fixed;   /* image does NOT scroll with the page */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;         /* size of the background image */
+  color: #fff;
+}
+
+.bg-box {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  margin-bottom: 250px;           /* makes the section long enough to scroll */
+}
+
+/* ---------- TASK 3: Border styles ---------- */
+.border-section { background-color: #fff8e6; }
+
+.four-borders {
+  padding: 20px;
+  margin-bottom: 25px;
+  border-top: 6px solid crimson;
+  border-right: 8px dashed royalblue;
+  border-bottom: 5px dotted green;
+  border-left: 10px double orange;
+}
+
+.solid-demo,
+.dashed-demo,
+.dotted-demo,
+.double-demo {
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+.solid-demo  { border: 3px solid #333; }
+.dashed-demo { border: 3px dashed #333; }
+.dotted-demo { border: 3px dotted #333; }
+.double-demo { border: 6px double #333; }
+
+/* ---------- TASK 4: Height and width ---------- */
+.size-section { background-color: #eef7ee; }
+
+.px-box {
+  height: 120px;              /* pixels */
+  width: 300px;               /* pixels */
+  background-color: #7fb3ff;
+}
+
+.parent {
+  height: 300px;              /* parent needs a height for % to work */
+  width: 500px;
+  max-width: 100%;
+  background-color: #ddd;
+  border: 2px solid #333;
+}
+
+.percent-box {
+  height: 50%;                /* percentage of the parent's height */
+  width: 60%;                 /* percentage of the parent's width */
+  background-color: #ff9d9d;
+}
+
+/* ---------- TASK 5: Fonts and text-align ---------- */
+.font-section { background-color: #ffffff; }
+
+.normal {
+  font-style: normal;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: black;
+  text-align: left;
+}
+
+.italic {
+  font-style: italic;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  color: blue;
+  text-align: center;
+}
+
+.oblique {
+  font-style: oblique;
+  font-family: "Courier New", monospace;
+  font-size: 24px;
+  color: green;
+  text-align: right;
+}
+
+.justify {
+  font-family: Verdana, sans-serif;
+  font-size: 18px;
+  color: crimson;
+  text-align: justify;
+}

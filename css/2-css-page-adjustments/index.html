@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Page Adjustments</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header" id="top">
+      <h1>CSS Page Adjustments</h1>
+    </header>
+
+    <nav class="page-nav">
+      <a href="#task1">1. Table hover</a>
+      <a href="#task2">2. Visibility and display</a>
+      <a href="#task3">3. Long page</a>
+      <a href="#task4">4. Padding and margin</a>
+      <a href="#task5">5. Multiple backgrounds</a>
+    </nav>
+
+    <!-- ============ TASK 1: Table with black border and hover colour ============ -->
+    <section id="task1">
+      <h2>Task 1: Table border and hover colour</h2>
+      <p>Hover over a row to see it change colour.</p>
+      <table class="hover-table">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Marks</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Aman</td>
+            <td>HTML</td>
+            <td>85</td>
+          </tr>
+          <tr>
+            <td>Sara</td>
+            <td>CSS</td>
+            <td>92</td>
+          </tr>
+          <tr>
+            <td>Rahul</td>
+            <td>JavaScript</td>
+            <td>74</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ============ TASK 2: Visibility and display ============ -->
+    <section id="task2">
+      <h2>Task 2: Visibility and display</h2>
+
+      <h3>visibility</h3>
+      <div class="vis-row">
+        <div class="vis-box vis-visible">visible</div>
+        <div class="vis-box vis-hidden">hidden</div>
+        <div class="vis-box vis-visible">after hidden</div>
+      </div>
+      <p class="note">
+        The "hidden" box is invisible but still takes up space (see the gap).
+      </p>
+
+      <p>collapse works on table rows. The second row below is collapsed:</p>
+      <table class="hover-table">
+        <tr>
+          <td>Row 1 (visible)</td>
+        </tr>
+        <tr class="vis-collapse">
+          <td>Row 2 (collapse)</td>
+        </tr>
+        <tr>
+          <td>Row 3 (visible)</td>
+        </tr>
+      </table>
+
+      <h3>display</h3>
+      <div class="display-demo">
+        <div class="d-none">display: none (you will not see this)</div>
+        <div class="d-inline">inline A</div>
+        <div class="d-inline">inline B</div>
+        <div class="d-block">display: block (takes the full line)</div>
+        <div class="d-listitem">display: list-item</div>
+        <div class="d-contents">
+          <span class="contents-child"
+            >display: contents (the wrapper box disappears, the child
+            stays)</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TASK 3: Long page with smooth scrolling ============ -->
+    <section id="task3">
+      <h2>Task 3: Long page with smooth scrolling</h2>
+      <p>
+        <a href="#bottom" class="scroll-link">Click to go to bottom of page</a>
+      </p>
+
+      <div class="long-content">
+        <p>Scroll area. This block is tall so the page is long.</p>
+        <p>
+          The smooth scrolling is set with
+          <code>scroll-behavior: smooth</code> on the html element.
+        </p>
+        <p>Keep scrolling or use the link above.</p>
+      </div>
+
+      <p id="bottom">
+        <a href="#top" class="scroll-link">Click to go to top of page</a>
+      </p>
+    </section>
+
+    <!-- ============ TASK 4: Padding and margin ============ -->
+    <section id="task4">
+      <h2>Task 4: Padding and margin</h2>
+      <p>
+        Padding is space <b>inside</b> the border. Margin is space
+        <b>outside</b> the border.
+      </p>
+
+      <div class="pm-wrap">
+        <div class="pm-box pad-small">padding: 5px</div>
+        <div class="pm-box pad-large">padding: 30px</div>
+        <div class="pm-box mar-small">margin: 5px</div>
+        <div class="pm-box mar-large">margin: 30px</div>
+        <div class="pm-box pm-mixed">
+          padding: 10px 40px; margin: 20px 0 20px 60px
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TASK 5: Multiple background images ============ -->
+    <section id="task5">
+      <h2>Task 5: Multiple background images</h2>
+
+      <div class="multi-bg">
+        <h3>Two images on one element</h3>
+        <p>
+          A small image sits at the top-left and a large image fills the box
+          behind it.
+        </p>
+      </div>
+
+      <div class="multi-bg-resize">
+        <h3>Adjustable size</h3>
+        <p>
+          Resize the browser window and the sizes adjust (percentage and cover).
+        </p>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p>CSS Page Adjustments Assignment</p>
+    </footer>
+  </body>
+</html>

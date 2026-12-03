@@ -1,0 +1,205 @@
+/* ---------- Common styles ---------- */
+html {
+  scroll-behavior: smooth;   /* Task 3: smooth scrolling */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.page-header,
+.page-footer {
+  background-color: #1a3c6e;
+  color: #fff;
+  padding: 15px 20px;
+}
+
+.page-header h1 { margin: 0; }
+.page-footer { text-align: center; }
+.page-footer p { margin: 0; }
+
+.page-nav {
+  background-color: #2f5fa8;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.page-nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-right: 18px;
+}
+
+.page-nav a:hover { text-decoration: underline; }
+
+section {
+  padding: 30px 20px;
+  border-bottom: 1px solid #ddd;
+  scroll-margin-top: 50px;   /* keeps headings below the sticky nav */
+}
+
+/* ---------- TASK 1: Table border and hover ---------- */
+.hover-table {
+  border-collapse: collapse;
+  width: 100%;
+  border: 2px solid black;
+}
+
+.hover-table th,
+.hover-table td {
+  border: 1px solid black;
+  padding: 8px;
+  text-align: left;
+}
+
+.hover-table th {
+  background-color: #1a3c6e;
+  color: #fff;
+}
+
+.hover-table tr:hover td {
+  background-color: #ffd966;   /* colour changes on hover */
+}
+
+/* ---------- TASK 2: Visibility and display ---------- */
+.vis-row { display: flex; gap: 10px; }
+
+.vis-box {
+  width: 140px;
+  padding: 15px;
+  background-color: #7fb3ff;
+  text-align: center;
+}
+
+.vis-visible { visibility: visible; }
+.vis-hidden { visibility: hidden; }
+.vis-collapse { visibility: collapse; }
+
+.note { font-size: 14px; color: #555; }
+
+.display-demo {
+  background-color: #f1f5fb;
+  border: 1px solid #b8c4d6;
+  padding: 10px;
+}
+
+.d-none { display: none; }
+
+.d-inline {
+  display: inline;
+  background-color: #ffe08a;
+  padding: 4px 8px;
+}
+
+.d-block {
+  display: block;
+  background-color: #b6e3b6;
+  padding: 6px;
+  margin-top: 8px;
+}
+
+.d-listitem {
+  display: list-item;
+  margin-left: 25px;
+  margin-top: 8px;
+}
+
+.d-contents {
+  display: contents;           /* wrapper's own box is removed */
+  background-color: red;       /* this will NOT show, because the box is gone */
+  border: 3px solid red;       /* neither will this */
+}
+
+.contents-child {
+  display: block;
+  margin-top: 8px;
+  background-color: #f6c1c1;
+  padding: 6px;
+}
+
+/* ---------- TASK 3: Long page ---------- */
+.long-content {
+  height: 1200px;              /* makes the page long */
+  background: linear-gradient(#e6f0ff, #1a3c6e);
+  padding: 15px;
+  margin: 15px 0;
+}
+
+.scroll-link {
+  display: inline-block;
+  padding: 8px 14px;
+  background-color: #1a3c6e;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.scroll-link:hover { background-color: #2f5fa8; }
+
+/* ---------- TASK 4: Padding and margin ---------- */
+.pm-wrap {
+  background-color: #eee;
+  border: 1px dashed #888;
+}
+
+.pm-box {
+  background-color: #9ec5ff;
+  border: 3px solid #1a3c6e;
+  outline: 1px dashed red;     /* outline is drawn outside the border so margin is easier to see */
+}
+
+.pad-small { padding: 5px; }
+.pad-large { padding: 30px; }
+.mar-small { margin: 5px; }
+.mar-large { margin: 30px; }
+
+.pm-mixed {
+  padding: 10px 40px;                /* top/bottom 10, left/right 40 */
+  margin: 20px 0 20px 60px;          /* top right bottom left */
+}
+
+/* ---------- TASK 5: Multiple background images ---------- */
+.multi-bg {
+  height: 280px;
+  padding: 15px;
+  color: #fff;
+  background-color: #1a3c6e;
+  background-image:
+    url("https://picsum.photos/id/237/200/200"),
+    url("https://picsum.photos/id/1015/1000/600");
+  background-repeat: no-repeat, no-repeat;
+  background-position: left top, center;
+  background-size: 120px 120px, cover;     /* first image fixed size, second fills the box */
+}
+
+.multi-bg h3,
+.multi-bg p {
+  margin-left: 135px;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 4px 8px;
+}
+
+.multi-bg-resize {
+  margin-top: 25px;
+  height: 280px;
+  padding: 15px;
+  color: #fff;
+  background-color: #444;
+  background-image:
+    url("https://picsum.photos/id/237/200/200"),
+    url("https://picsum.photos/id/1025/1000/600");
+  background-repeat: no-repeat, no-repeat;
+  background-position: right bottom, center;
+  background-size: 25% auto, 100% 100%;    /* percentage sizes adjust with the box */
+}
+
+.multi-bg-resize h3,
+.multi-bg-resize p {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 4px 8px;
+  display: inline-block;
+}

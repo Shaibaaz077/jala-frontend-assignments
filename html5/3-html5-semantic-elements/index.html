@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Semantic Elements</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>HTML5 Semantic Elements</h1>
+    </header>
+
+    <nav class="page-nav">
+      <a href="#task1">1. Non-semantic (div, span)</a>
+      <a href="#task2">2. Form, table, article</a>
+      <a href="#task3">3. All HTML5 tags</a>
+    </nav>
+
+    <main>
+      <!-- ================= TASK 1: Non-semantic elements ================= -->
+      <section id="task1" class="task">
+        <h2 class="task-title">Task 1: Non-semantic elements (div and span)</h2>
+
+        <div class="demo-site">
+          <div class="top-bar">
+            <div class="title">My Website (built with div and span)</div>
+          </div>
+
+          <div class="menu">
+            <span class="menu-item">Home</span>
+            <span class="menu-item">About</span>
+            <span class="menu-item">Contact</span>
+          </div>
+
+          <div class="content">
+            <div class="post">
+              <div class="post-title">What is a non-semantic element?</div>
+              <div>
+                <span class="highlight">div</span> and
+                <span class="highlight">span</span>
+                do not describe their content. The browser and screen readers
+                cannot tell what each block is for.
+              </div>
+            </div>
+          </div>
+
+          <div class="bottom-bar">
+            <span>© 2026 My Website</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= TASK 2: form, table, article ================= -->
+      <section id="task2" class="task">
+        <h2 class="task-title">Task 2: Form, table and article</h2>
+
+        <article>
+          <h3>Why semantic HTML matters</h3>
+          <p>
+            Semantic tags give meaning to your page. They help search engines,
+            screen readers and other developers understand the structure.
+          </p>
+        </article>
+
+        <h3>Student Marks (table)</h3>
+        <table>
+          <caption>
+            Marks of the class
+          </caption>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>HTML</th>
+              <th>CSS</th>
+              <th>JavaScript</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Aman</td>
+              <td>85</td>
+              <td>78</td>
+              <td>80</td>
+            </tr>
+            <tr>
+              <td>Sara</td>
+              <td>92</td>
+              <td>88</td>
+              <td>90</td>
+            </tr>
+            <tr>
+              <td>Rahul</td>
+              <td>74</td>
+              <td>70</td>
+              <td>68</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Contact Us (form)</h3>
+        <form action="#" method="post">
+          <label for="name">Name:</label>
+          <input type="text" id="name" name="name" required /><br />
+
+          <label for="email">Email:</label>
+          <input type="email" id="email" name="email" required /><br />
+
+          <label for="msg">Message:</label>
+          <textarea id="msg" name="msg" rows="4" cols="30"></textarea><br />
+
+          <input type="submit" value="Send" />
+        </form>
+      </section>
+
+      <!-- ================= TASK 3: All HTML5 tags ================= -->
+      <section id="task3" class="task">
+        <h2 class="task-title">Task 3: All HTML5 semantic tags</h2>
+
+        <div class="blog">
+          <header class="blog-header">
+            <hgroup>
+              <h2>The Daily Coder</h2>
+              <p>News and tips for web developers</p>
+            </hgroup>
+          </header>
+
+          <nav class="blog-nav">
+            <a href="#news">News</a>
+            <a href="#tips">Tips</a>
+            <a href="#task1">Back to Task 1</a>
+          </nav>
+
+          <div class="layout">
+            <div class="main-column">
+              <section id="news">
+                <h3>Latest News</h3>
+
+                <article>
+                  <h4>HTML5 makes pages easier to understand</h4>
+                  <p>
+                    Published on
+                    <time datetime="2026-12-03">3 December 2026</time>
+                  </p>
+                  <p>
+                    Semantic tags like <mark>header</mark>, <mark>nav</mark> and
+                    <mark>footer</mark> describe the role of each part of the
+                    page.
+                  </p>
+
+                  <figure>
+                    <img
+                      src="https://via.placeholder.com/400x200"
+                      alt="Sample web layout"
+                    />
+                    <figcaption>
+                      Figure 1: A typical web page layout.
+                    </figcaption>
+                  </figure>
+                </article>
+              </section>
+
+              <section id="tips">
+                <h3>Quick Tips</h3>
+                <article>
+                  <h4>Always add alt text</h4>
+                  <p>
+                    Posted at <time datetime="18:30">6:30 PM</time> by the
+                    editor.
+                  </p>
+                  <p>Every image should have an <mark>alt</mark> attribute.</p>
+                </article>
+              </section>
+            </div>
+
+            <aside>
+              <h3>Related Links</h3>
+              <ul>
+                <li>HTML Basics</li>
+                <li>CSS Basics</li>
+                <li>JavaScript Basics</li>
+              </ul>
+            </aside>
+          </div>
+
+          <footer class="blog-footer">
+            <p>
+              © <time datetime="2026">2026</time> The Daily Coder. All rights
+              reserved.
+            </p>
+          </footer>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer">
+      <p>HTML5 Semantic Elements Assignment</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Access and Properties</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>JavaScript Access and Properties</h1>
+    </header>
+
+    <nav class="page-nav">
+      <a href="#task1">1. this keyword</a>
+      <a href="#task2">2. call() and apply()</a>
+      <a href="#task3">3. Counter</a>
+      <a href="#task4">4. Getter and setter</a>
+      <a href="#task5">5. Prototype</a>
+    </nav>
+
+    <!-- TASK 1 -->
+    <section id="task1">
+      <h2>Task 1: this keyword (button disappears on click)</h2>
+
+      <p>Way 1: <code>this</code> inside an inline onclick:</p>
+      <button class="vanish-btn" onclick="this.style.display = 'none'">
+        Click me, I will disappear
+      </button>
+
+      <p>Way 2: <code>this</code> inside an event listener:</p>
+      <button class="vanish-btn" id="btnVanish2">Click me too</button>
+
+      <p>
+        <button id="btnShowAgain" class="secondary">
+          Show the buttons again
+        </button>
+      </p>
+    </section>
+
+    <!-- TASK 2 -->
+    <section id="task2">
+      <h2>Task 2: call() and apply()</h2>
+      <button id="btnCallApply">Run call() and apply()</button>
+      <pre id="out2" class="output"></pre>
+    </section>
+
+    <!-- TASK 3 -->
+    <section id="task3">
+      <h2>Task 3: Counter</h2>
+      <p class="count-display">Count: <span id="countValue">0</span></p>
+      <button id="btnCount">Count</button>
+      <button id="btnCountReset" class="secondary">Reset</button>
+    </section>
+
+    <!-- TASK 4 -->
+    <section id="task4">
+      <h2>Task 4: Counter with getter and setter</h2>
+      <p class="count-display">Value: <span id="accessorValue">0</span></p>
+      <button id="btnAccInc">Increase using setter</button>
+      <button id="btnAccSet">Set value to 10</button>
+      <button id="btnAccNeg" class="secondary">Try a negative value</button>
+      <button id="btnAccReset" class="secondary">Reset</button>
+      <pre id="out4" class="output"></pre>
+    </section>
+
+    <!-- TASK 5 -->
+    <section id="task5">
+      <h2>Task 5: Add properties to an existing function using prototype</h2>
+      <button id="btnProto">Run prototype example</button>
+      <pre id="out5" class="output"></pre>
+    </section>
+
+    <footer class="page-footer">
+      <p>JavaScript Access and Properties Assignment</p>
+    </footer>
+  </body>
+</html>

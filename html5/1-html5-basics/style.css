@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  line-height: 1.6;
+}
+
+/* Pseudo-classes */
+a:hover { color: red; text-decoration: underline; }
+a:visited { color: purple; }
+li:first-child { font-weight: bold; }
+li:nth-child(even) { color: teal; }
+label:hover { color: green; }
+
+/* Pseudo-elements */
+p::first-letter { font-size: 28px; color: crimson; }
+p::first-line { font-variant: small-caps; }
+h2::before { content: "★ "; color: orange; }
+h2::after { content: " ★"; color: orange; }
+blockquote::before { content: "“"; font-size: 24px; }
+
+.box {
+  border: 1px solid #333;
+  padding: 10px;
+  margin: 10px 0;
+}
+
+.highlight {
+  background: yellow;
+}

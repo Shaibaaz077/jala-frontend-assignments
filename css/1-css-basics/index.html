@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CSS Basics</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <h1>CSS Basics Assignment</h1>
+    </header>
+
+    <nav class="page-nav">
+      <a href="#task2">Task 2: Background</a>
+      <a href="#task3">Task 3: Borders</a>
+      <a href="#task4">Task 4: Height and Width</a>
+      <a href="#task5">Task 5: Fonts</a>
+    </nav>
+
+    <!-- Task 1 (CSS comments) is inside style.css -->
+
+    <!-- ============ TASK 2: Background colour and image ============ -->
+    <section id="task2" class="bg-section">
+      <div class="bg-box">
+        <h2>Task 2: Background colour and image</h2>
+        <p>The image stays fixed while this content scrolls.</p>
+      </div>
+      <div class="bg-box">
+        <h3>Scroll check</h3>
+        <p>
+          The background colour is set first, and the image sits on top of it.
+        </p>
+      </div>
+      <div class="bg-box">
+        <h3>Background size</h3>
+        <p>The image size is controlled with background-size.</p>
+      </div>
+    </section>
+
+    <!-- ============ TASK 3: Border styles ============ -->
+    <section id="task3" class="border-section">
+      <h2>Task 3: Border styles</h2>
+
+      <div class="four-borders">
+        Different style, width and colour on each side.
+      </div>
+
+      <div class="solid-demo">solid</div>
+      <div class="dashed-demo">dashed</div>
+      <div class="dotted-demo">dotted</div>
+      <div class="double-demo">double</div>
+    </section>
+
+    <!-- ============ TASK 4: Height and width ============ -->
+    <section id="task4" class="size-section">
+      <h2>Task 4: Height and width</h2>
+
+      <h3>In pixels</h3>
+      <div class="px-box">height: 120px; width: 300px;</div>
+
+      <h3>In percentage (relative to the parent box)</h3>
+      <div class="parent">
+        <div class="percent-box">height: 50%; width: 60%;</div>
+      </div>
+    </section>
+
+    <!-- ============ TASK 5: Fonts and text-align ============ -->
+    <section id="task5" class="font-section">
+      <h2>Task 5: Fonts and text alignment</h2>
+
+      <p class="normal">
+        font-style: normal | Arial | 16px | black | left aligned
+      </p>
+      <p class="italic">
+        font-style: italic | Georgia | 20px | blue | center aligned
+      </p>
+      <p class="oblique">
+        font-style: oblique | Courier New | 24px | green | right aligned
+      </p>
+      <p class="justify">
+        font-family: Verdana | 18px | crimson | justified. This is a longer
+        sentence so you can see how justified text stretches evenly from the
+        left edge to the right edge of the box.
+      </p>
+    </section>
+
+    <footer class="page-footer">
+      <p>CSS Basics Assignment</p>
+    </footer>
+  </body>
+</html>
